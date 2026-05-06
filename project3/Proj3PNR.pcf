@@ -1,0 +1,14 @@
+#LED Pins:
+set_io o_LED_1 56
+set_io o_LED_2 57
+set_io o_LED_3 59
+set_io o_LED_4 60
+
+#Push-Button:
+set_io i_SW_1 53
+set_io i_SW_2 51
+set_io i_SW_3 54
+set_io i_SW_4 52
+
+#CLK:
+set_io i_CLK 15
